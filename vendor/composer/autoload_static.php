@@ -7,7 +7,7 @@ namespace Composer\Autoload;
 class ComposerStaticInit6c6ab4f4b2a2401ce4e1532895b3c804
 {
     public static $prefixLengthsPsr4 = array (
-        'L' => 
+        'L' =>
         array (
             'Lkngc\\CryptocurrencyForGivewp\\PublicView\\' => 41,
             'Lkngc\\CryptocurrencyForGivewp\\Includes\\' => 39,
@@ -16,15 +16,15 @@ class ComposerStaticInit6c6ab4f4b2a2401ce4e1532895b3c804
     );
 
     public static $prefixDirsPsr4 = array (
-        'Lkngc\\CryptocurrencyForGivewp\\PublicView\\' => 
+        'Lkngc\\CryptocurrencyForGivewp\\PublicView\\' =>
         array (
             0 => __DIR__ . '/../..' . '/Public',
         ),
-        'Lkngc\\CryptocurrencyForGivewp\\Includes\\' => 
+        'Lkngc\\CryptocurrencyForGivewp\\Includes\\' =>
         array (
             0 => __DIR__ . '/../..' . '/Includes',
         ),
-        'Lkngc\\CryptocurrencyForGivewp\\Admin\\' => 
+        'Lkngc\\CryptocurrencyForGivewp\\Admin\\' =>
         array (
             0 => __DIR__ . '/../..' . '/Admin',
         ),
